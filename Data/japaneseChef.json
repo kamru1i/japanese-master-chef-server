@@ -4,7 +4,10 @@
       "chefId": "chef001TakashiSaito",
       "picture": "https://cdn.tatlerasia.com/asiatatler/i/my/2018/11/05133720-o-takashi-saito_cover_1818x1209.jpg",
       "name": "Takashi Saito",
-      "description": "Chef Saito is a master of traditional Japanese cuisine, specializing in sushi and sashimi. He has won numerous awards for his precise techniques and attention to detail.",
+      "specialty": "Edomae Sushi",
+      "region": "Minato, Tokyo",
+      "michelin_stars": 3,
+      "description": "Chef Saito is a master of traditional Edomae sushi and sashimi, celebrated across Tokyo for red-vinegar shari seasoning, knife precision, and seasonal sourcing from Toyosu Market.",
       "experience_years": 25,
       "num_recipes": 50,
       "likes": 10000,
@@ -12,40 +15,75 @@
         {
           "recipeId": "recipe0001",
           "name": "Maguro Nigiri",
+          "category": "Sushi & Sashimi",
+          "difficulty": "Master",
+          "prep_time": 25,
+          "cook_time": 20,
+          "servings": 2,
           "ingredients": [
-            "tuna",
-            "sushi rice",
-            "wasabi",
-            "soy sauce",
-            "pickled ginger"
+            "200g sushi-grade bluefin tuna",
+            "2 cups seasoned sushi rice",
+            "1 tsp freshly grated wasabi",
+            "2 tbsp aged soy sauce",
+            "40g pickled ginger (gari)"
           ],
-          "cooking_method": "1. Form the sushi rice into oblong shapes. 2. Top each rice ball with a slice of tuna. 3. Serve with wasabi, soy sauce, and pickled ginger.",
+          "steps": [
+            "Pat the chilled bluefin tuna dry and slice cleanly against the grain into 20g ribbons.",
+            "Dampen palms lightly with vinegar water and shape warm sushi rice into airy oblong pillows.",
+            "Dot a small dab of freshly grated wasabi on the underside of each tuna slice.",
+            "Drape the tuna over the rice and gently press twice to seal without compacting the grains.",
+            "Brush lightly with soy sauce and serve immediately alongside pickled ginger."
+          ],
+          "cooking_method": "1. Slice chilled bluefin tuna against the grain. 2. Shape warm seasoned sushi rice into airy oblong pillows. 3. Add a dab of fresh wasabi and drape tuna gently on top. 4. Brush lightly with aged soy sauce and serve with pickled ginger.",
           "rating": 4.8
         },
         {
           "recipeId": "recipe0002",
           "name": "Uni Sashimi",
+          "category": "Sushi & Sashimi",
+          "difficulty": "Easy",
+          "prep_time": 15,
+          "cook_time": 0,
+          "servings": 2,
           "ingredients": [
-            "sea urchin",
-            "shiso leaves",
-            "lemon juice",
-            "soy sauce",
-            "wasabi"
+            "120g Hokkaido sea urchin (uni)",
+            "6 fresh shiso leaves",
+            "1 tbsp yuzu or lemon juice",
+            "2 tbsp light soy sauce",
+            "1 tsp freshly grated wasabi"
           ],
-          "cooking_method": "1. Arrange the sea urchin on a plate. 2. Garnish with shiso leaves. 3. Serve with a squeeze of lemon juice, soy sauce, and wasabi.",
+          "steps": [
+            "Chill ceramic serving plates in the refrigerator for 15 minutes.",
+            "Arrange crisp shiso leaves symmetrically across each cold plate.",
+            "Lift whole uni lobes gently with wooden chopsticks and place onto the shiso leaves.",
+            "Finish with a delicate squeeze of yuzu or lemon juice and serve with soy sauce and wasabi on the side."
+          ],
+          "cooking_method": "1. Chill ceramic plates thoroughly. 2. Arrange fresh shiso leaves as a base. 3. Place whole Hokkaido sea urchin lobes carefully on top. 4. Serve with yuzu or lemon juice, light soy sauce, and fresh wasabi.",
           "rating": 4.9
         },
         {
           "recipeId": "recipe0003",
           "name": "Chawanmushi",
+          "category": "Appetizer & Custard",
+          "difficulty": "Medium",
+          "prep_time": 15,
+          "cook_time": 18,
+          "servings": 4,
           "ingredients": [
-            "eggs",
-            "dashi",
-            "soy sauce",
-            "mirin",
-            "shiitake mushrooms"
+            "3 large eggs",
+            "2 cups cold dashi broth",
+            "1 tbsp light soy sauce",
+            "1 tbsp mirin",
+            "4 fresh shiitake mushrooms, sliced",
+            "8 small cooked shrimp"
           ],
-          "cooking_method": "1. Whisk together eggs, dashi, soy sauce, and mirin. 2. Pour the mixture into individual cups or bowls. 3. Add sliced shiitake mushrooms. 4. Steam until set.",
+          "steps": [
+            "Gently whisk eggs with cold dashi, soy sauce, and mirin without creating foam.",
+            "Strain the custard mixture twice through a fine-mesh sieve for a silky texture.",
+            "Divide sliced shiitake mushrooms and shrimp among four heatproof custard cups.",
+            "Pour in the strained egg mixture, cover with foil, and steam over gentle low heat for 16–18 minutes until just set."
+          ],
+          "cooking_method": "1. Whisk eggs gently with cold dashi, soy sauce, and mirin. 2. Strain twice through a fine sieve. 3. Pour over sliced shiitake mushrooms and shrimp in cups. 4. Steam over low heat until silky and just set.",
           "rating": 4.7
         }
       ]
@@ -54,7 +92,10 @@
       "chefId": "chef002YoshihiroMurata",
       "picture": "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1000&q=80",
       "name": "Yoshihiro Murata",
-      "description": "Chef Murata is a third-generation owner of a Kyoto restaurant famous for its kaiseki cuisine. He is known for his innovative twists on traditional dishes.",
+      "specialty": "Kyoto Kaiseki",
+      "region": "Higashiyama, Kyoto",
+      "michelin_stars": 3,
+      "description": "Chef Murata is a third-generation steward of Kyoto kaiseki dining, known for elevating seasonal washoku ingredients and refining classic broth harmony for modern palates.",
       "experience_years": 30,
       "num_recipes": 70,
       "likes": 15000,
@@ -62,22 +103,76 @@
         {
           "recipeId": "recipe0004",
           "name": "Saba Nitsuke",
-          "ingredients": ["mackerel", "soy sauce", "sake", "mirin", "ginger"],
-          "cooking_method": "1. Cut the mackerel into serving-size pieces. 2. Combine soy sauce, sake, mirin, and ginger in a pot. 3. Add the mackerel and simmer until cooked through.",
+          "category": "Kaiseki & Simmered",
+          "difficulty": "Medium",
+          "prep_time": 15,
+          "cook_time": 20,
+          "servings": 2,
+          "ingredients": [
+            "400g fresh mackerel fillets",
+            "3 tbsp soy sauce",
+            "3 tbsp sake",
+            "2 tbsp mirin",
+            "30g fresh ginger, julienned",
+            "1 cup water"
+          ],
+          "steps": [
+            "Score the skin side of each mackerel fillet lightly and blanch briefly in hot water to remove excess oil.",
+            "Combine water, sake, mirin, soy sauce, and half the ginger in a shallow wide saucepan and bring to a gentle simmer.",
+            "Lay the mackerel skin-side up in the simmering broth and place a foil drop lid (otoshibuta) directly over the fish.",
+            "Simmer gently for 12–15 minutes, basting occasionally until glossy, then garnish with the remaining ginger."
+          ],
+          "cooking_method": "1. Score and briefly blanch mackerel fillets. 2. Simmer water, sake, mirin, soy sauce, and ginger in a wide pan. 3. Add fish skin-side up under a drop lid. 4. Simmer 12–15 minutes until glazed and tender.",
           "rating": 4.5
         },
         {
           "recipeId": "recipe0005",
           "name": "Kakiage Tempura",
-          "ingredients": ["shrimp", "squid", "onion", "carrot", "flour"],
-          "cooking_method": "1. Cut the seafood and vegetables into small pieces. 2. Mix with flour and water to make a batter. 3. Deep-fry until golden brown.",
+          "category": "Grilled & Tempura",
+          "difficulty": "Medium",
+          "prep_time": 20,
+          "cook_time": 15,
+          "servings": 4,
+          "ingredients": [
+            "180g peeled shrimp, chopped",
+            "120g squid rings, diced",
+            "1 medium yellow onion, sliced",
+            "1 medium carrot, julienned",
+            "1 cup cake flour",
+            "1 cup ice-cold water"
+          ],
+          "steps": [
+            "Pat chopped shrimp, squid, onion, and carrot dry and toss lightly with 2 tablespoons of flour.",
+            "Loosely mix the remaining flour and ice-cold water with chopsticks — keep the batter slightly lumpy.",
+            "Fold the seafood and vegetables into the cold batter just enough to coat evenly.",
+            "Slide spoonful clusters into 175°C neutral oil and fry for 2–3 minutes until crisp and pale golden; drain on a wire rack."
+          ],
+          "cooking_method": "1. Cut seafood and vegetables evenly and dust with flour. 2. Whisk cake flour with ice-cold water loosely. 3. Fold in the filling and slide nests into 175°C oil. 4. Fry until crisp and golden, draining on a wire rack.",
           "rating": 4.6
         },
         {
           "recipeId": "recipe0006",
           "name": "Cherry Blossom Rice",
-          "ingredients": ["rice", "sakura leaves", "sake", "sugar", "salt"],
-          "cooking_method": "1. Rinse the rice and soak for 30 minutes. 2. Drain and add water to the rice cooker. 3. Add sakura leaves, sake, sugar, and salt to the rice cooker. 4. Cook until done.",
+          "category": "Kaiseki & Simmered",
+          "difficulty": "Easy",
+          "prep_time": 35,
+          "cook_time": 25,
+          "servings": 4,
+          "ingredients": [
+            "2 cups Japanese short-grain rice",
+            "6 salted sakura leaves",
+            "2 tbsp sake",
+            "1 tsp raw sugar",
+            "1/2 tsp sea salt",
+            "2 cups filtered water"
+          ],
+          "steps": [
+            "Rinse short-grain rice until the water runs mostly clear, then soak in cold water for 30 minutes and drain.",
+            "Desalt the sakura leaves briefly in cool water, pat dry, and finely chop four while reserving two whole.",
+            "Add rice, water, sake, sugar, and salt to a rice cooker or heavy donabe pot.",
+            "Lay the whole sakura leaves on top, cook until fluffy, then rest 10 minutes before folding in the chopped leaves."
+          ],
+          "cooking_method": "1. Rinse and soak rice for 30 minutes, then drain. 2. Add rice, water, sake, sugar, and salt to a cooker. 3. Top with desalted sakura leaves and cook until tender. 4. Fold in finely chopped leaves and serve warm.",
           "rating": 4.8
         }
       ]
@@ -86,7 +181,10 @@
       "chefId": "chef003NobuMatsuhisa",
       "picture": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Nobu_Matsuhisa_with_sushi.png",
       "name": "Nobu Matsuhisa",
-      "description": "Chef Matsuhisa is a celebrity chef and restaurateur known for his fusion of Japanese and South American cuisine. He has restaurants around the world, including in New York, Tokyo, and Dubai.",
+      "specialty": "Japanese-Peruvian Fusion",
+      "region": "Tokyo / Los Angeles",
+      "michelin_stars": 1,
+      "description": "Chef Matsuhisa is a world-renowned chef and restaurateur celebrated for blending classical Japanese technique with vibrant Peruvian flavors across Tokyo, New York, London, and Dubai.",
       "experience_years": 40,
       "num_recipes": 100,
       "likes": 20000,
@@ -94,40 +192,75 @@
         {
           "recipeId": "recipe0007",
           "name": "Black Cod Miso",
+          "category": "Grilled & Tempura",
+          "difficulty": "Medium",
+          "prep_time": 20,
+          "cook_time": 12,
+          "servings": 2,
           "ingredients": [
-            "black cod",
-            "white miso paste",
-            "mirin",
-            "sake",
-            "sugar"
+            "2 black cod fillets (180g each)",
+            "1/2 cup white miso paste (saikyo)",
+            "3 tbsp mirin",
+            "3 tbsp sake",
+            "1/4 cup granulated sugar"
           ],
-          "cooking_method": "1. Mix white miso paste, mirin, sake, and sugar to make the marinade. 2. Marinate the black cod for at least 24 hours. 3. Broil until cooked through.",
+          "steps": [
+            "Boil sake and mirin in a small saucepan for 30 seconds to burn off alcohol.",
+            "Lower heat, whisk in white miso paste and sugar until dissolved and glossy, then cool completely.",
+            "Coat pat-dried black cod fillets thoroughly in the miso marinade and refrigerate for 24–48 hours.",
+            "Wipe off excess miso and broil 6–8 minutes until deeply caramelized at the edges and flaky inside."
+          ],
+          "cooking_method": "1. Simmer sake and mirin, then dissolve white miso and sugar. 2. Cool marinade and coat black cod for 24–48 hours. 3. Wipe excess paste and broil until caramelized and tender.",
           "rating": 4.9
         },
         {
           "recipeId": "recipe0008",
-          "name": "Tiradito",
+          "name": "Yellowtail Tiradito",
+          "category": "Sushi & Sashimi",
+          "difficulty": "Easy",
+          "prep_time": 20,
+          "cook_time": 0,
+          "servings": 2,
           "ingredients": [
-            "yellowtail",
-            "lime juice",
-            "aji amarillo peppers",
-            "garlic",
-            "cilantro"
+            "200g sashimi-grade yellowtail",
+            "3 tbsp fresh lime juice",
+            "1 tbsp aji amarillo paste",
+            "1 clove garlic, finely grated",
+            "2 tbsp cilantro leaves",
+            "1 tsp flaky sea salt"
           ],
-          "cooking_method": "1. Slice the yellowtail thinly. 2. Arrange on a plate. 3. Mix lime juice, aji amarillo peppers, garlic, and cilantro to make the sauce. 4. Pour the sauce over the fish.",
+          "steps": [
+            "Slice chilled yellowtail thinly on a clean diagonal and fan across a cold platter.",
+            "Whisk lime juice, aji amarillo paste, grated garlic, and a pinch of flaky salt into a bright dressing.",
+            "Spoon the chilled sauce generously along the base of the yellowtail just before serving.",
+            "Scatter fresh cilantro leaves over top and serve immediately."
+          ],
+          "cooking_method": "1. Slice chilled yellowtail thinly and arrange on a platter. 2. Blend lime juice, aji amarillo paste, garlic, and salt. 3. Spoon sauce over fish and garnish with fresh cilantro.",
           "rating": 4.7
         },
         {
           "recipeId": "recipe0009",
           "name": "Soba Noodles with Tempura",
+          "category": "Noodles & Curry",
+          "difficulty": "Medium",
+          "prep_time": 25,
+          "cook_time": 20,
+          "servings": 2,
           "ingredients": [
-            "soba noodles",
-            "shrimp",
-            "eggplant",
-            "sweet potato",
-            "flour"
+            "200g dried buckwheat soba noodles",
+            "6 large shrimp, butterflied",
+            "1 small Japanese eggplant, sliced",
+            "1 small sweet potato, sliced",
+            "1 cup all-purpose flour",
+            "1 cup cold dipping broth (tsuyu)"
           ],
-          "cooking_method": "1. Cook the soba noodles according to the package instructions. 2. Make tempura by dipping shrimp, eggplant, and sweet potato in a batter made of flour and water. 3. Deep-fry until golden brown.",
+          "steps": [
+            "Cook soba noodles according to package directions, rinse thoroughly under ice water, and drain well.",
+            "Slice eggplant and sweet potato thinly; score shrimp undersides so they stay straight while frying.",
+            "Dip shrimp and vegetables into cold flour-water batter and fry at 175°C until crisp and light gold.",
+            "Plate chilled soba with a small bowl of dipping tsuyu and arrange hot tempura on the side."
+          ],
+          "cooking_method": "1. Boil soba noodles and chill under cold water. 2. Prepare light tempura batter with cold water and flour. 3. Fry shrimp, eggplant, and sweet potato until crisp. 4. Serve alongside chilled soba and dipping tsuyu.",
           "rating": 4.6
         }
       ]
@@ -136,7 +269,10 @@
       "chefId": "chef004MasaharuMorimoto",
       "picture": "https://media1.orlandoweekly.com/orlando/imager/u/original/2461047/morinoto_peking_750.jpg",
       "name": "Masaharu Morimoto",
-      "description": "Chef Morimoto is an Iron Chef and a master of both traditional Japanese cuisine and fusion cooking. He has restaurants in New York, Las Vegas, and other cities around the world.",
+      "specialty": "Modern Japanese Fusion",
+      "region": "Hiroshima / New York",
+      "michelin_stars": 1,
+      "description": "Chef Morimoto is an Iron Chef celebrated worldwide for uniting classic Japanese precision with bold global ingredients across acclaimed restaurants, sake collaborations, and modern tasting menus.",
       "experience_years": 35,
       "num_recipes": 80,
       "likes": 18000,
@@ -144,121 +280,250 @@
         {
           "recipeId": "recipe00010",
           "name": "Toro Tartare",
+          "category": "Sushi & Sashimi",
+          "difficulty": "Easy",
+          "prep_time": 15,
+          "cook_time": 0,
+          "servings": 2,
           "ingredients": [
-            "tuna belly",
-            "avocado",
-            "wasabi",
-            "soy sauce",
-            "sesame oil"
+            "180g fatty tuna belly (toro)",
+            "1 ripe avocado, finely diced",
+            "1 tsp freshly grated wasabi",
+            "1 tbsp soy sauce",
+            "1 tsp toasted sesame oil",
+            "8 crispy rice crackers"
           ],
-          "cooking_method": "1. Chop the tuna belly and avocado into small pieces. 2. Mix with wasabi, soy sauce, and sesame oil. 3. Serve with rice crackers.",
+          "steps": [
+            "Finely dice cold fatty tuna belly and ripe avocado into uniform cubes.",
+            "Gently combine tuna with soy sauce, toasted sesame oil, and grated wasabi.",
+            "Layer diced avocado into a small ring mold, press the dressed toro gently on top, and unmold.",
+            "Serve immediately with crisp rice crackers."
+          ],
+          "cooking_method": "1. Dice fatty tuna belly and avocado evenly. 2. Toss tuna gently with wasabi, soy sauce, and sesame oil. 3. Mold neatly over avocado and serve with crispy rice crackers.",
           "rating": 4.8
         },
         {
           "recipeId": "recipe00011",
           "name": "Katsu Curry",
+          "category": "Noodles & Curry",
+          "difficulty": "Medium",
+          "prep_time": 20,
+          "cook_time": 35,
+          "servings": 4,
           "ingredients": [
-            "chicken",
-            "onion",
-            "carrot",
-            "potato",
-            "curry powder"
+            "4 boneless chicken thighs",
+            "1 cup panko breadcrumbs",
+            "2 medium onions, sliced",
+            "2 carrots, chunked",
+            "2 potatoes, cubed",
+            "3 tbsp Japanese curry roux"
           ],
-          "cooking_method": "1. Coat the chicken in flour, egg, and panko breadcrumbs. 2. Fry until golden brown. 3. Saute onion, carrot, and potato in a pot. 4. Add curry powder and water to the pot. 5. Simmer until the vegetables are tender. 6. Serve the chicken on top of the curry.",
+          "steps": [
+            "Sauté sliced onions until sweet and translucent, add carrots and potatoes, and simmer with water until tender.",
+            "Stir Japanese curry roux into the simmering vegetables until rich and velvety.",
+            "Coat seasoned chicken thighs in flour, beaten egg, and crisp panko breadcrumbs.",
+            "Fry at 175°C until golden and cooked through, rest 3 minutes, slice, and plate over steamed rice with curry."
+          ],
+          "cooking_method": "1. Coat chicken in flour, egg, and panko breadcrumbs. 2. Fry until golden brown. 3. Simmer onion, carrot, and potato until tender, then melt in curry roux. 4. Slice crispy chicken over steamed rice and curry.",
           "rating": 4.7
         },
         {
           "recipeId": "recipe00012",
-          "name": "Chawanmushi",
+          "name": "Silky Dashi Chawanmushi",
+          "category": "Appetizer & Custard",
+          "difficulty": "Medium",
+          "prep_time": 12,
+          "cook_time": 18,
+          "servings": 4,
           "ingredients": [
-            "eggs",
-            "dashi broth",
-            "soy sauce",
-            "mirin",
-            "shiitake mushrooms"
+            "3 large eggs",
+            "2 cups kelp-bonito dashi",
+            "1 tbsp soy sauce",
+            "1 tbsp mirin",
+            "4 shiitake mushrooms, thinly sliced",
+            "2 tbsp mitsuba or scallion greens"
           ],
-          "cooking_method": "1. Whisk eggs and dashi broth together. 2. Strain the mixture and add soy sauce, mirin, and sliced shiitake mushrooms. 3. Steam until set.",
+          "steps": [
+            "Whisk eggs smoothly with cooled dashi broth, soy sauce, and mirin without introducing air bubbles.",
+            "Pass through a fine sieve into individual lidded bowls holding sliced shiitake mushrooms.",
+            "Steam gently for 15–18 minutes until the custard trembles softly at the center.",
+            "Scatter fresh mitsuba leaves across the top and serve warm."
+          ],
+          "cooking_method": "1. Whisk eggs and dashi broth together smoothly. 2. Strain and season with soy sauce and mirin over sliced shiitake. 3. Steam gently until just set and top with fresh mitsuba.",
           "rating": 4.5
         }
       ]
     },
     {
-      "chefId": "chef005TunaTartare",
+      "chefId": "chef005JiroOno",
       "picture": "https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=1000&q=80",
-      "name": "Tuna Tartare",
-      "description": "Chef Tuna is a master of sushi and has been recognized with three Michelin stars. He has a restaurant in Tokyo that is widely considered to be one of the best sushi restaurants in the world.",
-      "experience_years": 30,
-      "num_recipes": 50,
-      "likes": 15000,
+      "name": "Jiro Ono",
+      "specialty": "Traditional Edomae Sushi",
+      "region": "Ginza, Tokyo",
+      "michelin_stars": 3,
+      "description": "Chef Jiro Ono is a legendary sushi master of Ginza, revered worldwide for decades of disciplined Edomae craftsmanship, warm body-temperature rice, and uncompromising seasonal focus.",
+      "experience_years": 65,
+      "num_recipes": 55,
+      "likes": 24500,
       "recipes": [
         {
           "recipeId": "recipe00013",
           "name": "Otoro Nigiri",
-          "ingredients": ["otoro (fatty tuna)", "sushi rice", "wasabi"],
-          "cooking_method": "1. Make sushi rice by mixing rice vinegar, sugar, and salt with cooked rice. 2. Cut otoro into small pieces. 3. Mold rice into oblong shapes. 4. Place otoro on top of the rice. 5. Add a small amount of wasabi.",
+          "category": "Sushi & Sashimi",
+          "difficulty": "Master",
+          "prep_time": 30,
+          "cook_time": 20,
+          "servings": 2,
+          "ingredients": [
+            "160g otoro (fatty bluefin tuna)",
+            "2 cups warm sushi rice",
+            "2 tbsp red rice vinegar",
+            "1 tbsp sugar",
+            "1 tsp freshly grated wasabi"
+          ],
+          "steps": [
+            "Season freshly steamed short-grain rice with red rice vinegar, sugar, and salt using slicing motions.",
+            "Keep the rice at gentle body temperature covered with a damp cloth.",
+            "Cut otoro cleanly along its marbling lines and brush lightly with fresh wasabi.",
+            "Form delicate rice pillows with minimal pressure, place otoro seamlessly on top, and serve within seconds."
+          ],
+          "cooking_method": "1. Season warm rice with red vinegar and sugar. 2. Cut otoro cleanly along the marbling. 3. Shape airy rice pillows, add fresh wasabi, and press otoro lightly on top.",
           "rating": 4.9
         },
         {
           "recipeId": "recipe00014",
-          "name": "Uni Sashimi",
-          "ingredients": ["sea urchin", "shiso leaves", "soy sauce"],
-          "cooking_method": "1. Slice sea urchin into thin pieces. 2. Arrange on a plate with shiso leaves. 3. Drizzle with soy sauce.",
-          "rating": 4.7
+          "name": "Kohada Edomae Nigiri",
+          "category": "Sushi & Sashimi",
+          "difficulty": "Master",
+          "prep_time": 45,
+          "cook_time": 0,
+          "servings": 2,
+          "ingredients": [
+            "4 cured gizzard shad fillets (kohada)",
+            "2 cups seasoned sushi rice",
+            "3 tbsp rice vinegar",
+            "1 tsp sea salt",
+            "1 tsp grated fresh ginger"
+          ],
+          "steps": [
+            "Cure cleaned kohada fillets in sea salt for 20 minutes to draw out excess moisture.",
+            "Rinse briefly and bathe fillets in rice vinegar for 15 minutes until the skin brightens.",
+            "Score the shiny skin lightly with shallow diagonal lines so it curls gracefully over rice.",
+            "Press onto warm sushi rice with a whisper of grated ginger and brush with soy sauce."
+          ],
+          "cooking_method": "1. Salt-cure kohada fillets, then bathe lightly in rice vinegar. 2. Score the skin cleanly. 3. Form over warm sushi rice with grated ginger.",
+          "rating": 4.8
         },
         {
           "recipeId": "recipe00015",
           "name": "Anago Nigiri",
+          "category": "Grilled & Tempura",
+          "difficulty": "Master",
+          "prep_time": 25,
+          "cook_time": 25,
+          "servings": 2,
           "ingredients": [
-            "anago (saltwater eel)",
-            "sushi rice",
-            "shiso leaves"
+            "2 saltwater eel fillets (anago)",
+            "2 cups seasoned sushi rice",
+            "3 tbsp sweet tsume glaze",
+            "4 fresh shiso leaves",
+            "1 pinch toasted sansho pepper"
           ],
-          "cooking_method": "1. Grill anago until cooked through. 2. Mold sushi rice into oblong shapes. 3. Place anago on top of the rice. 4. Add a shiso leaf.",
-          "rating": 4.5
+          "steps": [
+            "Simmer cleaned anago gently in water, sake, and sugar until fork-tender.",
+            "Lightly torch or broil the eel for 60 seconds to awaken its delicate aroma.",
+            "Mold warm sushi rice, place a crisp shiso leaf if desired, and drape the warm eel over top.",
+            "Brush generously with reduced sweet tsume glaze and finish with a whisper of sansho pepper."
+          ],
+          "cooking_method": "1. Simmer anago until tender, then lightly broil. 2. Mold warm sushi rice into oblong pillows. 3. Drape eel on top, brush with tsume glaze, and dust with sansho pepper.",
+          "rating": 4.7
         }
       ]
     },
     {
-      "chefId": "chef006MatchaTiramisu",
+      "chefId": "chef006YoshihiroNarisawa",
       "picture": "https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=1000&q=80",
-      "name": "Matcha Tiramisu",
-      "description": "Chef Matcha is a third-generation owner of the renowned Kyoto Kikunoi restaurant. He is known for his traditional kaiseki cuisine and has been recognized with three Michelin stars.",
-      "experience_years": 45,
-      "num_recipes": 60,
-      "likes": 12000,
+      "name": "Yoshihiro Narisawa",
+      "specialty": "Satoyama Gastronomy",
+      "region": "Minami-Aoyama, Tokyo",
+      "michelin_stars": 2,
+      "description": "Chef Narisawa pioneers innovative Satoyama cuisine, celebrating the living harmony between Japan's forests, oceans, and sustainable farms with poetic seasonal storytelling.",
+      "experience_years": 32,
+      "num_recipes": 64,
+      "likes": 16800,
       "recipes": [
         {
           "recipeId": "recipe00016",
-          "name": "Saba Nitsuke",
-          "ingredients": ["mackerel", "mirin", "soy sauce", "sake", "ginger"],
-          "cooking_method": "1. Cut mackerel into fillets. 2. Simmer mirin, soy sauce, sake, and sliced ginger in a pot. 3. Add the mackerel to the pot and simmer until cooked through.",
+          "name": "Herb-Simmered Mackerel",
+          "category": "Kaiseki & Simmered",
+          "difficulty": "Medium",
+          "prep_time": 15,
+          "cook_time": 20,
+          "servings": 2,
+          "ingredients": [
+            "2 fresh mackerel fillets",
+            "3 tbsp mirin",
+            "3 tbsp soy sauce",
+            "3 tbsp sake",
+            "20g fresh ginger, sliced",
+            "4 fresh sansho or basil leaves"
+          ],
+          "steps": [
+            "Bring mirin, soy sauce, sake, and sliced ginger to a quiet simmer in a wide shallow pan.",
+            "Nestle mackerel fillets carefully into the aromatic liquid and spoon sauce over the skin.",
+            "Simmer gently for 12 minutes until glossy and tender without breaking the flesh.",
+            "Plate with reduced broth and scatter aromatic green herb leaves over top."
+          ],
+          "cooking_method": "1. Simmer mirin, soy sauce, sake, and ginger. 2. Add mackerel fillets and baste gently until cooked through. 3. Finish with reduced glaze and fresh aromatic leaves.",
           "rating": 4.8
         },
         {
           "recipeId": "recipe00017",
-          "name": "Chawanmushi",
+          "name": "Forest Mushroom Custard",
+          "category": "Appetizer & Custard",
+          "difficulty": "Medium",
+          "prep_time": 18,
+          "cook_time": 16,
+          "servings": 4,
           "ingredients": [
-            "eggs",
-            "dashi broth",
-            "soy sauce",
-            "mirin",
-            "shiitake mushrooms"
+            "3 large farm eggs",
+            "2 cups roasted mushroom dashi",
+            "1 tbsp white soy sauce",
+            "1 tbsp mirin",
+            "100g assorted shiitake & maitake mushrooms"
           ],
-          "cooking_method": "1. Whisk eggs and dashi broth together. 2. Strain the mixture and add soy sauce, mirin, and sliced shiitake mushrooms. 3. Steam until set.",
-          "rating": 4.5
+          "steps": [
+            "Sauté half the sliced maitake and shiitake mushrooms gently until fragrant and golden.",
+            "Whisk eggs smoothly with cooled mushroom dashi, white soy sauce, and mirin; strain twice.",
+            "Place sautéed mushrooms in four warmed ceramic bowls and pour custard gently over them.",
+            "Steam over very low heat for 15–16 minutes until delicately set and garnish with crisp mushroom shavings."
+          ],
+          "cooking_method": "1. Sauté assorted mushrooms until fragrant. 2. Whisk eggs with mushroom dashi, strain twice, and pour over mushrooms. 3. Steam over gentle heat until velvety.",
+          "rating": 4.6
         },
         {
           "recipeId": "recipe00018",
           "name": "Goma Dofu",
+          "category": "Appetizer & Custard",
+          "difficulty": "Medium",
+          "prep_time": 20,
+          "cook_time": 15,
+          "servings": 4,
           "ingredients": [
-            "sesame seeds",
-            "kuzu starch",
-            "water",
-            "soy sauce",
-            "wasabi"
+            "1/2 cup white sesame paste (neri goma)",
+            "1/3 cup kuzu starch",
+            "2 cups cold filtered water",
+            "2 tbsp aged soy sauce",
+            "1 tsp freshly grated wasabi"
           ],
-          "cooking_method": "1. Grind sesame seeds into a paste. 2. Mix with kuzu starch and water. 3. Heat the mixture in a pot until it thickens. 4. Cool and slice into cubes. 5. Serve with soy sauce and wasabi.",
-          "rating": 4.6
+          "steps": [
+            "Blend white sesame paste and kuzu starch smoothly with cold water until lump-free.",
+            "Pour into a heavy pot over medium-low heat and stir constantly with a wooden spatula for 12–15 minutes.",
+            "Once thick, elastic, and glossy, scrape into a dampened square mold and smooth the surface.",
+            "Chill until firm, slice into neat cubes, and serve with a touch of aged soy sauce and fresh wasabi."
+          ],
+          "cooking_method": "1. Whisk sesame paste, kuzu starch, and cold water until smooth. 2. Stir over low heat until thick and glossy. 3. Chill in a mold, cut into cubes, and serve with soy sauce and wasabi.",
+          "rating": 4.7
         }
       ]
     }

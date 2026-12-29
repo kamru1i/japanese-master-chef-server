@@ -1,14 +1,15 @@
 {
   "name": "japanese-master-chef-server",
-  "version": "2.0.0",
-  "description": "Express 5 REST API for Japanese Master Chef",
+  "version": "2.1.0",
+  "description": "Express 5 REST API for Japanese Master Chef with search, filtering, pagination, dual persistence, and automated tests",
   "main": "index.js",
   "engines": {
     "node": ">=20.0.0"
   },
   "scripts": {
     "start": "node index.js",
-    "dev": "node --watch index.js"
+    "dev": "node --watch index.js",
+    "test": "node --test tests/*.test.js"
   },
   "author": "Kamrul Islam",
   "license": "ISC",
@@ -16,10 +17,19 @@
     "express",
     "rest-api",
     "japanese-master-chef",
+    "mongodb",
     "vercel"
   ],
   "dependencies": {
     "cors": "^2.8.6",
-    "express": "^5.3.0"
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "mongodb": "^8.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
   }
 }
