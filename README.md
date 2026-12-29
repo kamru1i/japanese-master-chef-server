@@ -7,10 +7,10 @@
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?style=flat-square&logo=node.js&logoColor=fff)](https://nodejs.org/)
 [![Express 5](https://img.shields.io/badge/Express-5.3-000000?style=flat-square&logo=express&logoColor=fff)](https://expressjs.com/)
 [![CORS](https://img.shields.io/badge/CORS-enabled-0d6efd?style=flat-square)](https://github.com/expressjs/cors)
-[![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-000000?style=flat-square&logo=vercel&logoColor=fff)](https://vercel.com/)
+[![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-000000?style=flat-square&logo=vercel&logoColor=fff)](https://japanese-master-chef-server.vercel.app/)
 [![Security Audit](https://img.shields.io/badge/npm%20audit-0%20vulnerabilities-success?style=flat-square)](./package.json)
 
-**[Live Frontend App](https://japanese-master-chef.web.app/)** · **[Client Repository](https://github.com/kamru1i/japanese-master-chef-client)**
+**[Live API](https://japanese-master-chef-server.vercel.app/)** · **[Live Frontend App](https://japanese-master-chef.web.app/)** · **[Client Repository](https://github.com/kamru1i/japanese-master-chef-client)**
 
 </div>
 
@@ -104,7 +104,10 @@ curl http://localhost:5000/teams
 
 ## Deployment
 
-This repository is connected directly to **Vercel** via GitHub integration. Every push to `main` automatically deploys the updated Express 5 API to production.
+This repository is linked directly to **Vercel** via GitHub integration (`Node.js 22.x`, Fluid Compute). Every push to `main` automatically deploys the updated Express 5 API to production:
+
+- **Primary Production URL:** https://japanese-master-chef-server.vercel.app/
+- **Team Alias:** https://japanese-master-chef-server-kamru1i.vercel.app/
 
 ---
 
