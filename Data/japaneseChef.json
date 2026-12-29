@@ -52,7 +52,7 @@
     },
     {
       "chefId": "chef002YoshihiroMurata",
-      "picture": "https://www.finedininglovers.com/sites/g/files/xknfdk626/files/styles/article_1200_800/public/2020-02/Yoshihiro_Murata_american_express_icon.jpg.webp?itok=YggX4etM",
+      "picture": "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1000&q=80",
       "name": "Yoshihiro Murata",
       "description": "Chef Murata is a third-generation owner of a Kyoto restaurant famous for its kaiseki cuisine. He is known for his innovative twists on traditional dishes.",
       "experience_years": 30,
@@ -84,7 +84,7 @@
     },
     {
       "chefId": "chef003NobuMatsuhisa",
-      "picture": "https://loscabos.nobuhotels.com/wp-content/uploads/2020/04/Chef-Nobu.jpg",
+      "picture": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Nobu_Matsuhisa_with_sushi.png",
       "name": "Nobu Matsuhisa",
       "description": "Chef Matsuhisa is a celebrity chef and restaurateur known for his fusion of Japanese and South American cuisine. He has restaurants around the world, including in New York, Tokyo, and Dubai.",
       "experience_years": 40,
@@ -136,7 +136,7 @@
       "chefId": "chef004MasaharuMorimoto",
       "picture": "https://media1.orlandoweekly.com/orlando/imager/u/original/2461047/morinoto_peking_750.jpg",
       "name": "Masaharu Morimoto",
-      "description": "Chef Morimoto is a Iron Chef and a master of both traditional Japanese cuisine and fusion cooking. He has restaurants in New York, Las Vegas, and other cities around the world.",
+      "description": "Chef Morimoto is an Iron Chef and a master of both traditional Japanese cuisine and fusion cooking. He has restaurants in New York, Las Vegas, and other cities around the world.",
       "experience_years": 35,
       "num_recipes": 80,
       "likes": 18000,
@@ -164,7 +164,7 @@
             "potato",
             "curry powder"
           ],
-          "cooking_method": "1. Coat the chicken in flour, egg, and panko breadcrumbs. 2.Fry until golden brown. 3. Saute onion, carrot, and potato in a pot. 4. Add curry powder and water to the pot. 5. Simmer until the vegetables are tender. 6. Serve the chicken on top of the curry.",
+          "cooking_method": "1. Coat the chicken in flour, egg, and panko breadcrumbs. 2. Fry until golden brown. 3. Saute onion, carrot, and potato in a pot. 4. Add curry powder and water to the pot. 5. Simmer until the vegetables are tender. 6. Serve the chicken on top of the curry.",
           "rating": 4.7
         },
         {
@@ -184,7 +184,7 @@
     },
     {
       "chefId": "chef005TunaTartare",
-      "picture": "https://hojosjapanese.com/wp-content/uploads/2019/04/Hojos-Japanese-Cuisine_Heather-Ogg-49-Edit.jpg",
+      "picture": "https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=1000&q=80",
       "name": "Tuna Tartare",
       "description": "Chef Tuna is a master of sushi and has been recognized with three Michelin stars. He has a restaurant in Tokyo that is widely considered to be one of the best sushi restaurants in the world.",
       "experience_years": 30,
@@ -220,7 +220,7 @@
     },
     {
       "chefId": "chef006MatchaTiramisu",
-      "picture": "https://media.thepeakmagazine.com.sg/public/2022/06/Imamura-Japanese-craftsmanship-restaurants-singapore.jpg",
+      "picture": "https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=1000&q=80",
       "name": "Matcha Tiramisu",
       "description": "Chef Matcha is a third-generation owner of the renowned Kyoto Kikunoi restaurant. He is known for his traditional kaiseki cuisine and has been recognized with three Michelin stars.",
       "experience_years": 45,

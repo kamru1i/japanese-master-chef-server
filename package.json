@@ -1,18 +1,25 @@
 {
-  "name": "chef-recipe-hunter-server",
-  "version": "1.0.0",
+  "name": "japanese-master-chef-server",
+  "version": "2.0.0",
+  "description": "Express 5 REST API for Japanese Master Chef",
   "main": "index.js",
-  "scripts": {
-    "start": "nodemon index",
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "engines": {
+    "node": ">=20.0.0"
   },
-  "author": "",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "author": "Kamrul Islam",
   "license": "ISC",
-  "keywords": [],
-  "description": "",
+  "keywords": [
+    "express",
+    "rest-api",
+    "japanese-master-chef",
+    "vercel"
+  ],
   "dependencies": {
-    "cors": "^2.8.5",
-    "express": "^4.18.2",
-    "nodemon": "^2.0.22"
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
   }
 }
